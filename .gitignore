@@ -1,0 +1,26 @@
+node_modules/
+
+# Secrets
+.env
+
+# Encrypted document storage
+storage/*
+!storage/.gitkeep
+
+# Database
+db/*.db
+db/*.db-shm
+db/*.db-wal
+!db/.gitkeep
+
+# Baileys session auth files
+auth/baileys_auth/
+!auth/.gitkeep
+
+# Logs
+logs/*.log
+logs/*.log.*
+
+# OS
+.DS_Store
+Thumbs.db
